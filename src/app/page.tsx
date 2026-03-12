@@ -54,13 +54,13 @@ export default function LandingPage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg?_wi=1",              imageAlt: "Beautiful new roof on luxury home"
+              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg",              imageAlt: "Beautiful new roof on luxury home"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg?_wi=1",              imageAlt: "Professional roof replacement completed"
+              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg",              imageAlt: "Professional roof replacement completed"
             },
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg?_wi=1",              imageAlt: "Professional roofing crew at work"
+              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg",              imageAlt: "Professional roofing crew at work"
             }
           ]}
           mediaAnimation="slide-up"
@@ -77,16 +77,16 @@ export default function LandingPage() {
           textboxLayout="default"
           features={[
             {
-              id: "01",              title: "Owner Supervised Projects",              description: "Tim Rigsby personally oversees every roofing job to ensure the highest standards and attention to detail.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg?_wi=2",              imageAlt: "Owner supervising roof project"
+              id: "01",              title: "Owner Supervised Projects",              description: "Tim Rigsby personally oversees every roofing job to ensure the highest standards and attention to detail.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg",              imageAlt: "Owner supervising roof project"
             },
             {
-              id: "02",              title: "Fast Response Times",              description: "Customers never wait long for inspections, repairs, or updates. We prioritize your time and peace of mind.",              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg?_wi=2",              imageAlt: "Quick professional response"
+              id: "02",              title: "Fast Response Times",              description: "Customers never wait long for inspections, repairs, or updates. We prioritize your time and peace of mind.",              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg",              imageAlt: "Quick professional response"
             },
             {
-              id: "03",              title: "High Quality Craftsmanship",              description: "Every roof is built to protect homes and look beautiful. Quality materials and expert installation every time.",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg?_wi=2",              imageAlt: "High quality roof installation"
+              id: "03",              title: "High Quality Craftsmanship",              description: "Every roof is built to protect homes and look beautiful. Quality materials and expert installation every time.",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg",              imageAlt: "High quality roof installation"
             },
             {
-              id: "04",              title: "Friendly Professional Crew",              description: "Respectful, hardworking team that treats every home with care and maintains the highest standards of professionalism.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg?_wi=3",              imageAlt: "Professional friendly roofing crew"
+              id: "04",              title: "Friendly Professional Crew",              description: "Respectful, hardworking team that treats every home with care and maintains the highest standards of professionalism.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg",              imageAlt: "Professional friendly roofing crew"
             }
           ]}
           animationType="slide-up"
@@ -130,13 +130,13 @@ export default function LandingPage() {
           textboxLayout="default"
           products={[
             {
-              id: "1",              name: "Roof Repair",              price: "Free Inspection",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg?_wi=4",              imageAlt: "Professional roof repair service"
+              id: "1",              name: "Roof Repair",              price: "Free Inspection",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg",              imageAlt: "Professional roof repair service"
             },
             {
-              id: "2",              name: "Roof Replacement",              price: "Custom Quote",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg?_wi=3",              imageAlt: "Complete roof replacement service"
+              id: "2",              name: "Roof Replacement",              price: "Custom Quote",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg",              imageAlt: "Complete roof replacement service"
             },
             {
-              id: "3",              name: "Roof Inspections",              price: "Free Estimate",              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg?_wi=3",              imageAlt: "Professional roof inspection"
+              id: "3",              name: "Roof Inspections",              price: "Free Estimate",              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg",              imageAlt: "Professional roof inspection"
             },
             {
               id: "4",              name: "Storm Damage Repair",              price: "Emergency Service",              imageSrc: "http://img.b2bpic.net/free-photo/closeup-roof-house-made-wooden-tiles_169016-24747.jpg",              imageAlt: "Storm damage repair service"
@@ -158,16 +158,16 @@ export default function LandingPage() {
           textboxLayout="default"
           features={[
             {
-              id: "1",              title: "Free Roof Inspection",              description: "We thoroughly assess your roof's condition and discuss all options with complete honesty.",              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg?_wi=4",              imageAlt: "Professional roof inspection"
+              id: "1",              title: "Free Roof Inspection",              description: "We thoroughly assess your roof's condition and discuss all options with complete honesty.",              imageSrc: "http://img.b2bpic.net/free-photo/new-brick-house-with-modular-chimney-stone-coated-metal-roof-tile-plastic-windows-rain-gutter_1253-1543.jpg",              imageAlt: "Professional roof inspection"
             },
             {
-              id: "2",              title: "Clear Honest Estimate",              description: "Transparent pricing with no surprises. We explain exactly what needs to be done and why.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg?_wi=5",              imageAlt: "Detailed estimate discussion"
+              id: "2",              title: "Clear Honest Estimate",              description: "Transparent pricing with no surprises. We explain exactly what needs to be done and why.",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-people-wearing-helmets_23-2149343655.jpg",              imageAlt: "Detailed estimate discussion"
             },
             {
-              id: "3",              title: "Fast Professional Installation",              description: "Our skilled crew works efficiently while maintaining the highest quality standards on every project.",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg?_wi=4",              imageAlt: "Professional installation in progress"
+              id: "3",              title: "Fast Professional Installation",              description: "Our skilled crew works efficiently while maintaining the highest quality standards on every project.",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg",              imageAlt: "Professional installation in progress"
             },
             {
-              id: "4",              title: "Final Inspection & Cleanup",              description: "We inspect every detail of the work and leave your property spotless and perfectly finished.",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg?_wi=5",              imageAlt: "Final roof inspection"
+              id: "4",              title: "Final Inspection & Cleanup",              description: "We inspect every detail of the work and leave your property spotless and perfectly finished.",              imageSrc: "http://img.b2bpic.net/free-photo/low-angle-smiley-senior-couple-with-coffee-cups_23-2149455012.jpg",              imageAlt: "Final roof inspection"
             }
           ]}
           animationType="slide-up"
